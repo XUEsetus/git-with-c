@@ -1,0 +1,27 @@
+# Compiled binaries
+bin/
+*.exe
+*.out
+
+# Object files
+obj/
+*.o
+*.obj
+
+# Test repository
+test_repo/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.bak
+*.backup
